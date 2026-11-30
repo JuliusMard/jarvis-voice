@@ -5,7 +5,7 @@
 
 I speak English, Swedish, and Spanish, and I'm currently learning Mandarin. This project aims to build a 'Jarvis-esque' voice recognition system and use it to test if a learned voiceprint survives switching languages, or whether the model gets distracted by what I’m saying instead of who is saying it.
 
-> Work in progress: currently building the audio feature pipeline.
+> **Status:** Work in progress. The audio feature pipeline is done; next up is creating and training the model in PyTorch
 
 ## Progress
 
