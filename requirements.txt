@@ -6,4 +6,3 @@ sounddevice
 soundfile
 PyQt6
 torch
-data/
